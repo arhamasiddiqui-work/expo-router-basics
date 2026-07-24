@@ -1,0 +1,45 @@
+Stack: most basic navigation pattern where screens are placed on top of each other like stack
+Each new screen sits on top of the previous one.
+Stack
+                
+                 +------------------------+
+                 |         stack          |
+                 |                        |
+                 |                        |
+                 |  +------------------+  |
+                 |  |     profile      |  |    +------------------+
+                 |  +------------------+  |    |     details      |
+                 |                        |    +------------------+
+                 |  +------------------+  |
+                 |  |      home        |  |
+                 |  +------------------+  |
+                 +------------------------+
+
+
+Tab: a navigation pattern where users switch b/w different screen using a tab bar, usually at the bottom
+
++----------------------------------------------------------+
+| tabs                                                     |
+|                                                          |
+|  +-------------+   +-------------+   +-------------+     |
+|  |    home     |   |   profile   |   |   details   |     |
+|  +-------------+   +-------------+   +-------------+     |
+|                                                          |
++----------------------------------------------------------+
+
+
+Nesting: putting one navigator inside another, access multiple screens within a tab
+
++----------------------------------------------------------+
+| tabs                                                     |
+|                                                          |
+|  +-------------+   +-------------+   +-------------+     |
+|  |  stack a    |   |  stack b    |   | stack c     |     |
+|  +-------------+   +-------------+   +-------------+     |
+|                                                          |
++----------------------------------------------------------+
+
+
+api-> server side where we communicate with 3rd party APIs
+[file] +api.ts : tells expo router that this file is not a route but an api
++middleware.ts: do a request to api before we actually process the api request we want to check some things e.g: if the user is authenticated or request is authorized etc
